@@ -1,0 +1,12 @@
+{
+  "client_id": 1,
+  "customer_name": "João Cliente",
+  "customer_phone": "+5511988877766",
+  "items": [
+    { "name": "Camiseta Tech", "qty": 1, "price": 129.9 },
+    { "name": "Boné Street", "qty": 1, "price": 89.9 }
+  ],
+  "total": 219.8,
+  "provider_charge_id": "CHG-PIX-DEMO-001",
+  "pix_key": "pix+key@demo.com"
+}
